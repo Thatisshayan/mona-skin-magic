@@ -6,7 +6,7 @@ function hasWebGL() {
     return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl')));
   } catch (e) { return false; }
 }
-const canUse3D = hasWebGL() && !prefersReducedMotion && window.innerWidth > 480;
+const canUse3D = hasWebGL() && !prefersReducedMotion;
 
 const heroCanvasEl = document.getElementById('hero-canvas');
 const rippleCanvasEl = document.getElementById('ripple-canvas');
