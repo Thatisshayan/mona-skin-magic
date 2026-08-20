@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Results | Mona Skin Magic — Toronto</title>
+  <meta name="description" content="Real before-and-after client results from Mona Skin Magic in Toronto — pigmentation correction, acne treatment, and more.">
+  <link rel="canonical" href="https://www.monaskinmagic.com/results.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Client Results | Mona Skin Magic — Toronto">
+  <meta property="og:description" content="Real before-and-after transformations from Mona Skin Magic clients.">
+  <meta property="og:image" content="https://www.monaskinmagic.com/assets/before-after-2.jpg">
+  <meta property="og:url" content="https://www.monaskinmagic.com/results.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="light-page">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <nav id="navbar" class="scrolled">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo.png" alt="Mona Skin Magic" width="512" height="512">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="results.html" aria-current="page">Results</a></li>
+      <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="toggleMobile()" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main id="main">
+    <header class="page-header">
+      <div class="page-header-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Results</span></nav>
+        <p class="hero-eyebrow">Real Transformations</p>
+        <h1>Results That Speak</h1>
+        <p>Witness the power of expert care — real Toronto clients, real results. Click any photo to view it in full detail.</p>
+      </div>
+    </header>
+
+    <section class="results reveal" style="padding-top:6rem;">
+      <div class="results-grid results-grid-full">
+        <div class="result-card" onclick="openLightbox('assets/before-after-1.jpg', 'Before and after skin transformation, pigmentation correction')">
+          <picture>
+            <source srcset="assets/before-after-1.webp" type="image/webp">
+            <img src="assets/before-after-1.jpg" alt="Before and after skin transformation - pigmentation correction" width="1013" height="2200" loading="lazy">
+          </picture>
+          <div class="result-label">Pigmentation Correction</div>
+        </div>
+        <div class="result-card" onclick="openLightbox('assets/before-after-2.jpg', 'Before and after acne treatment results')">
+          <picture>
+            <source srcset="assets/before-after-2.webp" type="image/webp">
+            <img src="assets/before-after-2.jpg" alt="Before and after acne treatment results" width="1920" height="1920" loading="lazy">
+          </picture>
+          <div class="result-label">Clear Skin Journey</div>
+        </div>
+      </div>
+      <p class="results-note">New case studies are added as clients complete their treatment plans and consent to share their results. Every photo here is a real client, unedited.</p>
+    </section>
+
+    <section class="about-extra reveal" style="text-align:center; padding-top:1rem;">
+      <h2>Curious what's possible for your skin?</h2>
+      <p style="margin-left:auto; margin-right:auto;">Every result starts with a consultation — book yours and Mona will map out a realistic plan and timeline for your goals.</p>
+      <a href="booking.html" class="btn-primary magnetic">Book a Consultation</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Mona Skin Magic" width="512" height="512">
+        </div>
+        <p class="footer-desc">Professional skincare treatments in a calm, caring environment — proudly serving Toronto. Results you can see, care you can feel.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html">Microneedling</a>
+        <a href="services.html">Facials</a>
+        <a href="services.html">LED Therapy</a>
+        <a href="services.html">Laser Hair Removal</a>
+        <a href="services.html">Hydro Facial</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://www.instagram.com/monaskinmagic/" target="_blank" rel="noopener">Instagram</a>
+        <a href="booking.html">Book Now</a>
+        <a href="mailto:hello@monaskinmagic.com">Email Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Mona Skin Magic, Toronto. All rights reserved. Crafted with care.
+    </div>
+  </footer>
+
+  <div class="sticky-cta" id="stickyCta">
+    <a href="booking.html" class="sticky-cta-btn">Book Now</a>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" onclick="event.stopPropagation(); closeLightbox();" aria-label="Close image preview">&times;</button>
+    <img src="" alt="Enlarged view" id="lightboxImg">
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

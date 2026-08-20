@@ -1,0 +1,5 @@
+# Unoptimized source photos kept as a local backup only
+assets/_originals/
+
+# Raw phone-export dump, not used by the site
+MonaSKinMAgicAsset/
